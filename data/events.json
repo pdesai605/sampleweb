@@ -1,0 +1,112 @@
+[
+  {
+    "id": "event-1",
+    "title": "Khelmohotsav",
+    "slug": "khelmohotsav",
+    "date": "2026-01-15",
+    "location": "Ghatkopar, Ward No. 131",
+    "thumbnail": "/placeholders/rakhee-event-khel.svg",
+    "description": "Annual sports festival celebrating fitness, teamwork and youth participation across the ward.",
+    "featured": true
+  },
+  {
+    "id": "event-2",
+    "title": "Van Mohotsav",
+    "slug": "van-mohotsav",
+    "date": "2026-07-10",
+    "location": "Ghatkopar East",
+    "thumbnail": "/placeholders/rakhee-event-van.svg",
+    "description": "Tree plantation drive promoting environmental awareness and green cover across neighbourhoods.",
+    "featured": true
+  },
+  {
+    "id": "event-3",
+    "title": "Dahi Handi",
+    "slug": "dahi-handi",
+    "date": "2025-08-27",
+    "location": "Ghatkopar",
+    "thumbnail": "/placeholders/rakhee-event-dahi.svg",
+    "description": "Janmashtami Dahi Handi celebrations with youth groups and community participation.",
+    "featured": true
+  },
+  {
+    "id": "event-4",
+    "title": "Gudi Padwa",
+    "slug": "gudi-padwa",
+    "date": "2026-03-19",
+    "location": "Ward No. 131",
+    "thumbnail": "/placeholders/rakhee-event-gudi.svg",
+    "description": "Traditional Maharashtrian New Year celebrations with citizens and cultural programmes.",
+    "featured": true
+  },
+  {
+    "id": "event-5",
+    "title": "Dussehra",
+    "slug": "dussehra",
+    "date": "2025-10-02",
+    "location": "Ghatkopar",
+    "thumbnail": "/placeholders/rakhee-event-dussehra.svg",
+    "description": "Dussehra celebrations marking the victory of good over evil with community gatherings.",
+    "featured": false
+  },
+  {
+    "id": "event-6",
+    "title": "Deep Mohotsav",
+    "slug": "deep-mohotsav",
+    "date": "2025-10-20",
+    "location": "Ghatkopar East",
+    "thumbnail": "/placeholders/rakhee-event-deep.svg",
+    "description": "Diwali celebrations — Deep Mohotsav with lighting, cultural events and citizen participation.",
+    "featured": true
+  },
+  {
+    "id": "event-7",
+    "title": "Chhath Pooja",
+    "slug": "chhath-pooja",
+    "date": "2025-10-27",
+    "location": "Ghatkopar",
+    "thumbnail": "/placeholders/rakhee-event-chhath.svg",
+    "description": "Chhath Pooja arrangements and support for devotees celebrating this sacred festival.",
+    "featured": false
+  },
+  {
+    "id": "event-8",
+    "title": "Health Camp",
+    "slug": "health-camp",
+    "date": "2026-02-20",
+    "location": "Ward No. 131",
+    "thumbnail": "/placeholders/rakhee-event-health.svg",
+    "description": "Free health check-up camp for residents with medical consultations and awareness sessions.",
+    "featured": true
+  },
+  {
+    "id": "event-9",
+    "title": "Blood Donation Drive",
+    "slug": "blood-donation",
+    "date": "2025-11-14",
+    "location": "Ghatkopar Community Hall",
+    "thumbnail": "/placeholders/rakhee-event-blood.svg",
+    "description": "Blood donation camp organised in association with local hospitals and youth volunteers.",
+    "featured": false
+  },
+  {
+    "id": "event-10",
+    "title": "Women's Programmes",
+    "slug": "womens-programmes",
+    "date": "2026-01-08",
+    "location": "Ward No. 131",
+    "thumbnail": "/placeholders/rakhee-event-women.svg",
+    "description": "Skill development, health awareness and empowerment programmes for women across the ward.",
+    "featured": true
+  },
+  {
+    "id": "event-11",
+    "title": "Youth Activities",
+    "slug": "youth-activities",
+    "date": "2025-12-05",
+    "location": "Ghatkopar Sports Ground",
+    "thumbnail": "/placeholders/rakhee-event-youth.svg",
+    "description": "Youth engagement activities including sports, workshops and leadership programmes.",
+    "featured": false
+  }
+]

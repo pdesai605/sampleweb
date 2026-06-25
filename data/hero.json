@@ -1,0 +1,46 @@
+{
+  "slides": [
+    {
+      "id": "slide-1",
+      "image": "/placeholders/rakhee-hero-1.svg",
+      "title": "Serving Ghatkopar with Dedication, Development & Trust",
+      "subtitle": "Fourth Consecutive Term Corporator · Ward No. 131 · Standing Committee Member — BMC",
+      "ctaPrimary": { "label": "Know More", "href": "/about" },
+      "ctaSecondary": { "label": "Development Works", "href": "/#development" },
+      "ctaTertiary": { "label": "Contact Office", "href": "/contact" },
+      "order": 0
+    },
+    {
+      "id": "slide-2",
+      "image": "/placeholders/rakhee-hero-2.svg",
+      "title": "Development That Reaches Every Lane",
+      "subtitle": "Roads, drainage, lighting, gardens and public facilities across Ward No. 131",
+      "ctaPrimary": { "label": "Development Works", "href": "/#development" },
+      "ctaSecondary": { "label": "Gallery", "href": "/gallery" },
+      "ctaTertiary": { "label": "Contact Office", "href": "/contact" },
+      "order": 1
+    },
+    {
+      "id": "slide-3",
+      "image": "/placeholders/rakhee-hero-3.svg",
+      "title": "Always With the People of Ghatkopar",
+      "subtitle": "Community programmes, health camps, festivals and citizen-first governance",
+      "ctaPrimary": { "label": "Community Events", "href": "/#events" },
+      "ctaSecondary": { "label": "Latest News", "href": "/news" },
+      "ctaTertiary": { "label": "Contact Office", "href": "/contact" },
+      "order": 2
+    }
+  ],
+  "headline": "Smt. Rakhee Jadhav",
+  "subheadline": "Corporator · Ward No. 131 · BMC",
+  "particlesEnabled": true,
+  "overlayOpacity": 0.55,
+  "height": "full",
+  "animation": "fade",
+  "socialLinks": [
+    { "id": "fb", "platform": "Facebook", "url": "https://facebook.com", "icon": "facebook" },
+    { "id": "tw", "platform": "Twitter", "url": "https://twitter.com", "icon": "twitter" },
+    { "id": "ig", "platform": "Instagram", "url": "https://instagram.com", "icon": "instagram" },
+    { "id": "yt", "platform": "YouTube", "url": "https://youtube.com", "icon": "youtube" }
+  ]
+}

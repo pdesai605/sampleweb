@@ -1,0 +1,42 @@
+{
+  "title": "Standing Together During COVID-19",
+  "subtitle": "24×7 Support for Every Family in Need",
+  "content": "During the COVID-19 Pandemic, Smt. Rakhee Jadhav remained available 24×7 to support citizens and ensure help reached every family in need across Ward No. 131. Her office coordinated medical assistance, ration distribution, vaccination awareness and continuous citizen outreach throughout the crisis.",
+  "activities": [
+    {
+      "id": "covid-1",
+      "title": "24×7 Citizen Helpline",
+      "description": "Round-the-clock phone support for medical emergencies, hospital coordination and citizen queries.",
+      "icon": "phone",
+      "order": 0
+    },
+    {
+      "id": "covid-2",
+      "title": "Medical & Hospital Coordination",
+      "description": "Helped citizens access beds, oxygen support and medical guidance during peak pandemic periods.",
+      "icon": "heart",
+      "order": 1
+    },
+    {
+      "id": "covid-3",
+      "title": "Ration & Food Support",
+      "description": "Organised ration kits and food support for families affected by lockdowns and loss of livelihood.",
+      "icon": "package",
+      "order": 2
+    },
+    {
+      "id": "covid-4",
+      "title": "Vaccination Awareness",
+      "description": "Camp drives and awareness campaigns to encourage vaccination across all age groups.",
+      "icon": "shield",
+      "order": 3
+    },
+    {
+      "id": "covid-5",
+      "title": "Door-to-Door Outreach",
+      "description": "Volunteers and ward staff visited homes to identify needs and ensure no family was left behind.",
+      "icon": "home",
+      "order": 4
+    }
+  ]
+}

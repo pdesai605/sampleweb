@@ -1,0 +1,7 @@
+[
+  { "id": "stat-1", "number": 4, "label": "Consecutive Terms as Corporator", "icon": "award", "displayText": "Four" },
+  { "id": "stat-2", "number": 100, "label": "Community Programmes", "icon": "users", "suffix": "+", "prefix": "" },
+  { "id": "stat-3", "number": 0, "label": "Citizens Served Across Ghatkopar", "icon": "heart", "displayText": "Thousands" },
+  { "id": "stat-4", "number": 0, "label": "COVID Support for Citizens", "icon": "clock", "displayText": "24×7" },
+  { "id": "stat-5", "number": 0, "label": "Commitment to Public Service", "icon": "star", "displayText": "Continuous" }
+]

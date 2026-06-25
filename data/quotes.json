@@ -1,0 +1,7 @@
+[
+  { "id": "quote-1", "text": "Transparent Governance", "image": "/placeholders/rakhee-quote-1.svg", "order": 0 },
+  { "id": "quote-2", "text": "Citizen-First Development", "image": "/placeholders/rakhee-quote-2.svg", "order": 1 },
+  { "id": "quote-3", "text": "Community Engagement", "image": "/placeholders/rakhee-quote-3.svg", "order": 2 },
+  { "id": "quote-4", "text": "Dedicated Public Service", "image": "/placeholders/rakhee-quote-4.svg", "order": 3 },
+  { "id": "quote-5", "text": "Trust of Ghatkopar", "image": "/placeholders/rakhee-quote-5.svg", "order": 4 }
+]

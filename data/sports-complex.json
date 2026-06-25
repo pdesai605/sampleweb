@@ -1,0 +1,12 @@
+{
+  "title": "Vision for Odeon Sports Complex",
+  "subtitle": "Transforming Sports & Youth Development in Ghatkopar",
+  "content": "Smt. Rakhee Jadhav envisions transforming the Odeon Swimming Pool into a modern Odeon Sports Complex — a world-class facility that encourages sports, fitness and youth development across Ghatkopar. This project aims to provide accessible sports infrastructure for children, youth and families, nurturing talent and promoting a healthy, active community.",
+  "image": "/placeholders/rakhee-odeon-main.svg",
+  "highlights": [
+    { "id": "h1", "title": "Modern Swimming Facilities", "description": "Upgraded pool infrastructure with safety standards and training programmes." },
+    { "id": "h2", "title": "Multi-Sport Arena", "description": "Courts and grounds for basketball, badminton, athletics and indoor sports." },
+    { "id": "h3", "title": "Youth Training Programmes", "description": "Coaching camps and tournaments to identify and nurture local sporting talent." },
+    { "id": "h4", "title": "Community Fitness", "description": "Affordable access for residents to promote health and wellness across all age groups." }
+  ]
+}

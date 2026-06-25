@@ -1,0 +1,34 @@
+[
+  {
+    "id": "test-1",
+    "quote": "Smt. Rakhee Jadhav has always been accessible. When we had a drainage issue in our lane, her office responded quickly and the work was completed within weeks.",
+    "author": "Resident, Ghatkopar East",
+    "role": "Ward No. 131 Citizen",
+    "image": "/placeholders/rakhee-testimonial-1.svg",
+    "order": 0
+  },
+  {
+    "id": "test-2",
+    "quote": "During COVID, her team was available day and night. They helped our society with ration support and hospital coordination when we needed it most.",
+    "author": "Housing Society Member",
+    "role": "Ghatkopar Resident",
+    "image": "/placeholders/rakhee-testimonial-2.svg",
+    "order": 1
+  },
+  {
+    "id": "test-3",
+    "quote": "The road improvement work in our area has made a visible difference. We appreciate her focus on development that citizens can actually see and feel.",
+    "author": "Local Shopkeeper",
+    "role": "Ward No. 131",
+    "image": "/placeholders/rakhee-testimonial-3.svg",
+    "order": 2
+  },
+  {
+    "id": "test-4",
+    "quote": "Her women's programmes have brought our community together. Skill workshops and health awareness sessions have genuinely helped many families.",
+    "author": "Women's Group Coordinator",
+    "role": "Community Leader",
+    "image": "/placeholders/rakhee-testimonial-4.svg",
+    "order": 3
+  }
+]

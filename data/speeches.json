@@ -1,0 +1,42 @@
+[
+  {
+    "id": "speech-1",
+    "title": "Welcome Speech",
+    "slug": "welcome-speech",
+    "date": "2026-01-01",
+    "thumbnail": "/placeholders/rakhee-speech-welcome.svg",
+    "description": "A warm welcome to all citizens visiting this official website — your gateway to ward updates, development works and citizen services.",
+    "content": "<p class=\"text-xl leading-relaxed\">Namaskar and welcome to the official website of Smt. Rakhee Jadhav, Corporator of Ward No. 131, Ghatkopar.</p><p>This platform has been created to keep you informed about development works, community programmes, public meetings and civic initiatives across our ward. I believe in transparent governance and continuous engagement with every resident.</p><p>Whether you wish to learn about ongoing projects, share a grievance, or stay updated on community events — this website is here to serve you. Together, let us continue building a Ghatkopar that we can all be proud of.</p>",
+    "featured": true
+  },
+  {
+    "id": "speech-2",
+    "title": "Introduction",
+    "slug": "introduction",
+    "date": "2025-06-15",
+    "thumbnail": "/placeholders/rakhee-speech-intro.svg",
+    "description": "An introduction to Smt. Rakhee Jadhav's journey as Corporator and Standing Committee Member of the BMC.",
+    "content": "<p class=\"text-xl leading-relaxed\">I am Smt. Rakhee Jadhav — Corporator from Ward No. 131 and a Standing Committee Member of the Brihanmumbai Municipal Corporation.</p><p>Serving my fourth consecutive term, I have dedicated myself to the development of Ghatkopar and the welfare of its citizens. From roads and drainage to health camps, festival celebrations and women's programmes — my office works every day to address your needs.</p><p>My approach is simple: listen first, act swiftly, and deliver results that improve the daily lives of every family in our ward.</p>",
+    "featured": true
+  },
+  {
+    "id": "speech-3",
+    "title": "Vision Speech",
+    "slug": "vision-speech",
+    "date": "2026-02-10",
+    "thumbnail": "/placeholders/rakhee-speech-vision.svg",
+    "description": "Sharing the vision for Ghatkopar — better infrastructure, youth development, and the Odeon Sports Complex.",
+    "content": "<p class=\"text-xl leading-relaxed\">My vision for Ghatkopar is clear and citizen-centred.</p><p>We must continue improving our roads, drainage systems and street lighting. We must invest in youth through sports programmes and the transformation of the Odeon Swimming Pool into a modern Odeon Sports Complex. We must empower women, support education, expand healthcare access and keep our environment clean and green.</p><p>Most importantly, we must make governance accessible — so that every citizen knows their voice is heard and their concerns are addressed. This is the Ghatkopar I am committed to building, together with you.</p>",
+    "featured": true
+  },
+  {
+    "id": "speech-4",
+    "title": "Public Address to Citizens",
+    "slug": "public-address",
+    "date": "2026-03-20",
+    "thumbnail": "/placeholders/rakhee-speech-public.svg",
+    "description": "A direct address to the citizens of Ward No. 131 on development priorities and civic participation.",
+    "content": "<p class=\"text-xl leading-relaxed\">Dear citizens of Ward No. 131,</p><p>Your trust over four consecutive terms is my greatest responsibility. Every road repaired, every drain cleaned, every health camp organised and every festival celebrated — is done with you at the centre of our efforts.</p><p>I urge you to stay engaged: attend ward meetings, share your suggestions, and hold our office accountable. Development is a shared journey, and together we will ensure Ghatkopar remains a ward of progress, community and pride.</p><p>Jai Hind. Jai Maharashtra.</p>",
+    "featured": true
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "title": "Vision for Ghatkopar",
+  "subtitle": "Building a Ward That Works for Every Citizen",
+  "cards": [
+    { "id": "v1", "title": "Better Roads", "description": "Smoother, safer roads and footpaths across every lane and junction.", "icon": "road", "order": 0 },
+    { "id": "v2", "title": "Youth Development", "description": "Sports, skill programmes and opportunities for Ghatkopar's young generation.", "icon": "users", "order": 1 },
+    { "id": "v3", "title": "Sports Infrastructure", "description": "Modern facilities including the proposed Odeon Sports Complex.", "icon": "trophy", "order": 2 },
+    { "id": "v4", "title": "Women's Empowerment", "description": "Welfare programmes, skill training and support networks for women.", "icon": "heart", "order": 3 },
+    { "id": "v5", "title": "Education", "description": "Supporting schools, libraries and educational initiatives for children.", "icon": "book", "order": 4 },
+    { "id": "v6", "title": "Healthcare", "description": "Regular health camps and improved access to medical services.", "icon": "activity", "order": 5 },
+    { "id": "v7", "title": "Clean Environment", "description": "Tree plantation, waste management and cleaner public spaces.", "icon": "leaf", "order": 6 },
+    { "id": "v8", "title": "Digital Citizen Services", "description": "Online grievance redressal and transparent ward updates for residents.", "icon": "smartphone", "order": 7 }
+  ]
+}

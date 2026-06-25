@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ach-1",
+    "title": "Fourth Consecutive Term",
+    "subtitle": "Trusted by the people of Ghatkopar",
+    "description": "Re-elected four times as Corporator of Ward No. 131 — a reflection of sustained citizen trust and visible ward development.",
+    "image": "/placeholders/rakhee-ach-1.svg",
+    "order": 0,
+    "featured": true
+  },
+  {
+    "id": "ach-2",
+    "title": "Standing Committee Member",
+    "subtitle": "BMC leadership at the municipal level",
+    "description": "Serves as Standing Committee Member of the Brihanmumbai Municipal Corporation, contributing to city-wide decisions while remaining rooted in ward-level service.",
+    "image": "/placeholders/rakhee-ach-2.svg",
+    "order": 1,
+    "featured": true
+  },
+  {
+    "id": "ach-3",
+    "title": "COVID-19 Relief Leadership",
+    "subtitle": "24×7 citizen support during the pandemic",
+    "description": "Coordinated round-the-clock medical help, ration support and vaccination awareness — ensuring no family in the ward was left without assistance.",
+    "image": "/placeholders/rakhee-ach-3.svg",
+    "order": 2,
+    "featured": true
+  }
+]

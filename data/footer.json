@@ -1,0 +1,39 @@
+{
+  "logo": "/placeholders/rakhee-logo.svg",
+  "description": "Official website of Smt. Rakhee Jadhav — Corporator, Ward No. 131, Ghatkopar. Standing Committee Member, Brihanmumbai Municipal Corporation. Serving her fourth consecutive term with dedication, development and trust.",
+  "columns": [
+    {
+      "title": "Quick Links",
+      "links": [
+        { "label": "About", "href": "/about" },
+        { "label": "Development Works", "href": "/#development" },
+        { "label": "Timeline", "href": "/timeline" },
+        { "label": "Gallery", "href": "/gallery" }
+      ]
+    },
+    {
+      "title": "Updates",
+      "links": [
+        { "label": "News", "href": "/news" },
+        { "label": "Videos", "href": "/videos" },
+        { "label": "Speeches", "href": "/speeches" },
+        { "label": "Community Events", "href": "/#events" }
+      ]
+    },
+    {
+      "title": "Citizen Services",
+      "links": [
+        { "label": "Contact Office", "href": "/contact" },
+        { "label": "Search", "href": "/search" },
+        { "label": "Vision for Ghatkopar", "href": "/#vision" },
+        { "label": "Odeon Sports Complex", "href": "/#odeon" }
+      ]
+    }
+  ],
+  "copyright": "© 2026 Smt. Rakhee Jadhav — Corporator, Ward No. 131, BMC. All rights reserved.",
+  "bottomLinks": [
+    { "label": "Privacy Policy", "href": "#" },
+    { "label": "Terms of Use", "href": "#" },
+    { "label": "Sitemap", "href": "#" }
+  ]
+}

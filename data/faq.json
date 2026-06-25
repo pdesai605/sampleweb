@@ -1,0 +1,6 @@
+[
+  { "id": "faq-1", "question": "How can I contact the corporator office?", "answer": "Visit the Contact page for office address, phone numbers and email. You can also visit the corporator office in Ghatkopar East during office hours.", "order": 0 },
+  { "id": "faq-2", "question": "Which ward does Smt. Rakhee Jadhav represent?", "answer": "She represents Ward No. 131 in Ghatkopar, Mumbai, as Corporator of the Brihanmumbai Municipal Corporation.", "order": 1 },
+  { "id": "faq-3", "question": "How can I report a civic issue?", "answer": "Contact the ward office by phone or email, or visit in person. You can also raise issues during open ward review meetings announced on the News page.", "order": 2 },
+  { "id": "faq-4", "question": "What is the Odeon Sports Complex vision?", "answer": "Smt. Rakhee Jadhav envisions transforming the Odeon Swimming Pool into a modern sports complex for youth development and community fitness in Ghatkopar.", "order": 3 }
+]

@@ -1,0 +1,46 @@
+{
+  "title": "About Smt. Rakhee Jadhav",
+  "subtitle": "Corporator · Ward No. 131 · Standing Committee Member, BMC",
+  "banner": "/placeholders/rakhee-about-banner.svg",
+  "sections": [
+    {
+      "id": "about-1",
+      "title": "Who She Is",
+      "content": "<p>Smt. Rakhee Jadhav is the Corporator from Ward No. 131, Ghatkopar, and a respected Standing Committee Member of the Brihanmumbai Municipal Corporation. She is serving her fourth consecutive term as a people's representative — a testament to the trust reposed in her by citizens across the ward.</p>",
+      "image": "/placeholders/rakhee-about-1.svg",
+      "order": 0
+    },
+    {
+      "id": "about-2",
+      "title": "Experience & Leadership",
+      "content": "<p>Over the years, Smt. Rakhee Jadhav has earned immense respect across Ghatkopar for her dedicated public service and development work. Her leadership is rooted in listening to citizens, resolving local issues promptly, and ensuring BMC resources reach every neighbourhood.</p>",
+      "image": "/placeholders/rakhee-about-2.svg",
+      "order": 1
+    },
+    {
+      "id": "about-3",
+      "title": "Public Service",
+      "content": "<p>From road and drainage improvements to health camps, festival celebrations and women's welfare programmes — her office remains actively engaged with residents throughout the year. She believes governance must be visible, accessible and accountable.</p>",
+      "image": "/placeholders/rakhee-about-3.svg",
+      "order": 2
+    },
+    {
+      "id": "about-4",
+      "title": "Vision",
+      "content": "<p>Smt. Rakhee Jadhav envisions a Ghatkopar where every citizen has access to quality roads, clean surroundings, sports facilities, healthcare and responsive civic services. Her focus remains citizen-first development with transparency at every step.</p>",
+      "image": "/placeholders/rakhee-about-4.svg",
+      "order": 3
+    },
+    {
+      "id": "about-5",
+      "title": "Achievements",
+      "content": "<p>Key milestones include multiple consecutive electoral victories, elevation as Standing Committee Member of BMC, extensive ward development works, successful community programmes and dedicated COVID-19 relief efforts that kept citizens supported around the clock.</p>",
+      "image": "/placeholders/rakhee-about-5.svg",
+      "order": 4
+    }
+  ],
+  "seo": {
+    "title": "About Smt. Rakhee Jadhav | Corporator Ward No. 131",
+    "description": "Biography and public service journey of Smt. Rakhee Jadhav, Corporator of Ward No. 131, Ghatkopar."
+  }
+}

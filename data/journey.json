@@ -1,0 +1,13 @@
+{
+  "title": "Serving Ghatkopar",
+  "subtitle": "A Journey of Trust, Development & Community",
+  "content": "From her first election to her fourth consecutive term as Corporator of Ward No. 131, Smt. Rakhee Jadhav's journey reflects unwavering commitment to the people of Ghatkopar. As a Standing Committee Member of the BMC, she combines grassroots connectivity with institutional leadership to deliver meaningful change.",
+  "image": "/placeholders/rakhee-journey.svg",
+  "milestones": [
+    { "id": "m1", "title": "Grassroots Connect", "description": "Building trust through direct citizen engagement", "icon": "users" },
+    { "id": "m2", "title": "First Victory", "description": "Elected Corporator of Ward No. 131", "icon": "vote" },
+    { "id": "m3", "title": "Ward Development", "description": "Roads, drainage, lighting & public facilities", "icon": "building" },
+    { "id": "m4", "title": "COVID Service", "description": "24×7 support during the pandemic", "icon": "heart" },
+    { "id": "m5", "title": "Standing Committee", "description": "BMC leadership & future vision", "icon": "landmark" }
+  ]
+}

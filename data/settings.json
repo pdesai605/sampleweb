@@ -1,0 +1,18 @@
+{
+  "siteName": "Smt. Rakhee Jadhav",
+  "logo": "/placeholders/rakhee-logo.svg",
+  "favicon": "/placeholders/rakhee-logo.svg",
+  "primaryColor": "#E8750A",
+  "secondaryColor": "#1A365D",
+  "accentColor": "#FFD700",
+  "fontFamily": "Inter",
+  "borderRadius": "0.5rem",
+  "containerWidth": "1280px",
+  "animationsEnabled": true,
+  "headerStyle": "transparent",
+  "footerStyle": "dark",
+  "buttonStyle": "rounded",
+  "cardStyle": "elevated",
+  "maintenanceMode": false,
+  "cookieMessage": "This website uses cookies to improve your experience while browsing ward updates and citizen services."
+}

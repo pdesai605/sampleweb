@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Smt. Rakhee Jadhav — Official Website
 
-## Getting Started
+Official website CMS for **Smt. Rakhee Jadhav**, Corporator of Ward No. 131, Ghatkopar, and Standing Committee Member of the Brihanmumbai Municipal Corporation.
 
-First, run the development server:
+## Quick Start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Public site:** http://localhost:3000
+- **Admin panel:** http://localhost:3000/admin
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+**Login:** `admin` / `admin123`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## About
 
-## Learn More
+JSON-powered CMS built with Next.js, TypeScript, Tailwind CSS, Framer Motion, and GSAP. All content is editable from the admin panel without code changes.
 
-To learn more about Next.js, take a look at the following resources:
+## Key Sections
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Hero with ward messaging and CTA buttons
+- Development Works, Community Events, COVID Service
+- Odeon Sports Complex vision
+- Vision for Ghatkopar cards
+- Timeline, News, Gallery, Videos, Speeches
+- Full admin CMS for all content types
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Content Storage
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+All data lives in `/data/*.json`. Admin edits persist via `/api/data/[key]`.

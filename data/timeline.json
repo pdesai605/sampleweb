@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tl-1",
+    "year": "Early Years",
+    "title": "Started Public Service",
+    "shortDescription": "Began working closely with residents of Ghatkopar, understanding local issues and civic needs.",
+    "description": "Smt. Rakhee Jadhav began her journey in public service by engaging directly with citizens of Ghatkopar — attending local meetings, understanding ward-level challenges and building relationships with community groups, housing societies and neighbourhood associations.",
+    "image": "/placeholders/rakhee-timeline-1.svg",
+    "gallery": [],
+    "order": 0
+  },
+  {
+    "id": "tl-2",
+    "year": "First Term",
+    "title": "First Election Victory",
+    "shortDescription": "Elected as Corporator of Ward No. 131 with strong citizen support.",
+    "description": "Citizens of Ward No. 131 placed their trust in Smt. Rakhee Jadhav with her first electoral victory as Corporator. She immediately focused on ward development, citizen grievance redressal and community engagement programmes.",
+    "image": "/placeholders/rakhee-timeline-2.svg",
+    "gallery": [],
+    "order": 1
+  },
+  {
+    "id": "tl-3",
+    "year": "Second Term",
+    "title": "Re-elected by the People",
+    "shortDescription": "Returned to office with renewed mandate to continue development work.",
+    "description": "Re-elected for a second consecutive term, she expanded development initiatives including road repairs, drainage improvements, garden beautification and regular ward review meetings with citizens.",
+    "image": "/placeholders/rakhee-timeline-3.svg",
+    "gallery": [],
+    "order": 2
+  },
+  {
+    "id": "tl-4",
+    "year": "2020–2021",
+    "title": "COVID Relief Work",
+    "shortDescription": "Remained available 24×7 to support citizens during the pandemic.",
+    "description": "During the COVID-19 pandemic, Smt. Rakhee Jadhav and her team worked round the clock — coordinating medical help, ration support, vaccination awareness and ensuring assistance reached every family in need across the ward.",
+    "image": "/placeholders/rakhee-timeline-4.svg",
+    "gallery": ["/placeholders/rakhee-covid-1.svg"],
+    "order": 3
+  },
+  {
+    "id": "tl-5",
+    "year": "Third Term",
+    "title": "Third Consecutive Victory",
+    "shortDescription": "Citizens reaffirmed their faith with a third consecutive electoral win.",
+    "description": "A third consecutive victory reflected the visible impact of ward development and her accessible, responsive style of governance. Major focus areas included infrastructure upgrades and community welfare programmes.",
+    "image": "/placeholders/rakhee-timeline-5.svg",
+    "gallery": [],
+    "order": 4
+  },
+  {
+    "id": "tl-6",
+    "year": "Fourth Term",
+    "title": "Fourth Consecutive Victory",
+    "shortDescription": "Continuing to serve Ward No. 131 with dedication and development focus.",
+    "description": "Now serving her fourth consecutive term, Smt. Rakhee Jadhav remains committed to transforming Ghatkopar through sustained development, citizen participation and accountable municipal governance.",
+    "image": "/placeholders/rakhee-timeline-6.svg",
+    "gallery": [],
+    "order": 5
+  },
+  {
+    "id": "tl-7",
+    "year": "Present",
+    "title": "Standing Committee Member — BMC",
+    "shortDescription": "Represents citizens at the highest decision-making levels of the BMC.",
+    "description": "As a Standing Committee Member of the Brihanmumbai Municipal Corporation, she contributes to city-wide policy decisions while continuing hands-on work in Ward No. 131 — ensuring local voices are heard at the municipal level.",
+    "image": "/placeholders/rakhee-timeline-7.svg",
+    "gallery": [],
+    "order": 6
+  },
+  {
+    "id": "tl-8",
+    "year": "Ahead",
+    "title": "Future Vision",
+    "shortDescription": "Modern sports complex, better infrastructure and digital citizen services.",
+    "description": "Looking ahead, her vision includes transforming the Odeon Swimming Pool into a modern Odeon Sports Complex, expanding youth development programmes, improving roads and drainage, and bringing more digital citizen services to Ghatkopar.",
+    "image": "/placeholders/rakhee-timeline-8.svg",
+    "gallery": [],
+    "order": 7
+  }
+]

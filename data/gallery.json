@@ -1,0 +1,28 @@
+{
+  "categories": [
+    { "id": "cat-all", "name": "All", "slug": "all", "order": 0 },
+    { "id": "cat-dev", "name": "Development Works", "slug": "development", "order": 1 },
+    { "id": "cat-meetings", "name": "Public Meetings", "slug": "meetings", "order": 2 },
+    { "id": "cat-events", "name": "Community Events", "slug": "events", "order": 3 },
+    { "id": "cat-khel", "name": "Khelmohotsav", "slug": "khelmohotsav", "order": 4 },
+    { "id": "cat-van", "name": "Van Mohotsav", "slug": "van-mohotsav", "order": 5 },
+    { "id": "cat-dahi", "name": "Dahi Handi", "slug": "dahi-handi", "order": 6 },
+    { "id": "cat-gudi", "name": "Gudi Padwa", "slug": "gudi-padwa", "order": 7 },
+    { "id": "cat-chhath", "name": "Chhath Pooja", "slug": "chhath", "order": 8 },
+    { "id": "cat-women", "name": "Women's Programmes", "slug": "women", "order": 9 },
+    { "id": "cat-sports", "name": "Sports Activities", "slug": "sports", "order": 10 },
+    { "id": "cat-covid", "name": "COVID Relief", "slug": "covid", "order": 11 }
+  ],
+  "albums": [
+    { "id": "alb-1", "title": "Road Development Works", "slug": "road-development", "categoryId": "cat-dev", "coverImage": "/placeholders/rakhee-gal-dev-1.svg", "featured": true, "order": 0, "date": "2026-03-15", "images": [{ "id": "i1", "src": "/placeholders/rakhee-gal-dev-1.svg", "alt": "Road development inauguration", "order": 0 }, { "id": "i2", "src": "/placeholders/rakhee-gal-dev-2.svg", "alt": "Road resurfacing work", "order": 1 }] },
+    { "id": "alb-2", "title": "Ward Review Meeting", "slug": "ward-review-meeting", "categoryId": "cat-meetings", "coverImage": "/placeholders/rakhee-gal-meeting-1.svg", "featured": true, "order": 1, "date": "2026-04-02", "images": [{ "id": "i3", "src": "/placeholders/rakhee-gal-meeting-1.svg", "alt": "Public meeting with citizens", "order": 0 }] },
+    { "id": "alb-3", "title": "Khelmohotsav 2026", "slug": "khelmohotsav-2026", "categoryId": "cat-khel", "coverImage": "/placeholders/rakhee-gal-khel-1.svg", "featured": true, "order": 2, "date": "2026-01-15", "images": [{ "id": "i4", "src": "/placeholders/rakhee-gal-khel-1.svg", "alt": "Khelmohotsav sports event", "order": 0 }] },
+    { "id": "alb-4", "title": "Van Mohotsav Plantation", "slug": "van-mohotsav", "categoryId": "cat-van", "coverImage": "/placeholders/rakhee-gal-van-1.svg", "featured": true, "order": 3, "date": "2026-07-10", "images": [{ "id": "i5", "src": "/placeholders/rakhee-gal-van-1.svg", "alt": "Tree plantation drive", "order": 0 }] },
+    { "id": "alb-5", "title": "Dahi Handi Celebrations", "slug": "dahi-handi", "categoryId": "cat-dahi", "coverImage": "/placeholders/rakhee-gal-dahi-1.svg", "featured": false, "order": 4, "date": "2025-08-27", "images": [{ "id": "i6", "src": "/placeholders/rakhee-gal-dahi-1.svg", "alt": "Dahi Handi event", "order": 0 }] },
+    { "id": "alb-6", "title": "Gudi Padwa 2026", "slug": "gudi-padwa-2026", "categoryId": "cat-gudi", "coverImage": "/placeholders/rakhee-gal-gudi-1.svg", "featured": true, "order": 5, "date": "2026-03-19", "images": [{ "id": "i7", "src": "/placeholders/rakhee-gal-gudi-1.svg", "alt": "Gudi Padwa celebrations", "order": 0 }] },
+    { "id": "alb-7", "title": "Chhath Pooja Arrangements", "slug": "chhath-pooja", "categoryId": "cat-chhath", "coverImage": "/placeholders/rakhee-gal-chhath-1.svg", "featured": false, "order": 6, "date": "2025-10-27", "images": [{ "id": "i8", "src": "/placeholders/rakhee-gal-chhath-1.svg", "alt": "Chhath Pooja", "order": 0 }] },
+    { "id": "alb-8", "title": "Women's Welfare Programme", "slug": "womens-programme", "categoryId": "cat-women", "coverImage": "/placeholders/rakhee-gal-women-1.svg", "featured": true, "order": 7, "date": "2026-01-08", "images": [{ "id": "i9", "src": "/placeholders/rakhee-gal-women-1.svg", "alt": "Women's programme", "order": 0 }] },
+    { "id": "alb-9", "title": "Youth Sports Activities", "slug": "youth-sports", "categoryId": "cat-sports", "coverImage": "/placeholders/rakhee-gal-sports-1.svg", "featured": false, "order": 8, "date": "2025-12-05", "images": [{ "id": "i10", "src": "/placeholders/rakhee-gal-sports-1.svg", "alt": "Youth sports", "order": 0 }] },
+    { "id": "alb-10", "title": "COVID Relief Efforts", "slug": "covid-relief", "categoryId": "cat-covid", "coverImage": "/placeholders/rakhee-gal-covid-1.svg", "featured": true, "order": 9, "date": "2021-06-01", "images": [{ "id": "i11", "src": "/placeholders/rakhee-gal-covid-1.svg", "alt": "COVID relief distribution", "order": 0 }] }
+  ]
+}

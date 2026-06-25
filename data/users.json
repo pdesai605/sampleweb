@@ -1,0 +1,18 @@
+[
+  {
+    "id": "user-1",
+    "username": "admin",
+    "email": "admin@example.org",
+    "role": "admin",
+    "avatar": "/placeholders/avatar.svg",
+    "lastLogin": "2026-06-25"
+  },
+  {
+    "id": "user-2",
+    "username": "editor",
+    "email": "editor@example.org",
+    "role": "editor",
+    "avatar": "/placeholders/avatar.svg",
+    "lastLogin": "2026-06-24"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "visitors": [
+    { "date": "2026-01", "count": 12500 },
+    { "date": "2026-02", "count": 15200 },
+    { "date": "2026-03", "count": 18900 },
+    { "date": "2026-04", "count": 22100 },
+    { "date": "2026-05", "count": 25600 },
+    { "date": "2026-06", "count": 28300 }
+  ],
+  "pageViews": [
+    { "page": "Home", "views": 45200 },
+    { "page": "About", "views": 12800 },
+    { "page": "Timeline", "views": 9600 },
+    { "page": "News", "views": 18400 },
+    { "page": "Gallery", "views": 11200 }
+  ],
+  "trafficSources": [
+    { "source": "Direct", "percentage": 35 },
+    { "source": "Social Media", "percentage": 28 },
+    { "source": "Search", "percentage": 22 },
+    { "source": "Referral", "percentage": 15 }
+  ],
+  "popularPages": [
+    { "page": "/", "views": 45200 },
+    { "page": "/news", "views": 18400 },
+    { "page": "/about", "views": 12800 },
+    { "page": "/gallery", "views": 11200 },
+    { "page": "/timeline", "views": 9600 }
+  ]
+}

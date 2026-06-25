@@ -1,0 +1,45 @@
+{
+  "home": {
+    "title": "Smt. Rakhee Jadhav | Corporator Ward No. 131 | Ghatkopar",
+    "description": "Official website of Smt. Rakhee Jadhav, Corporator of Ward No. 131 and Standing Committee Member of the Brihanmumbai Municipal Corporation.",
+    "keywords": "Rakhee Jadhav, Corporator, Ward 131, Ghatkopar, BMC, Mumbai, Standing Committee",
+    "ogTitle": "Smt. Rakhee Jadhav | Corporator Ward No. 131 | Ghatkopar",
+    "ogDescription": "Official website of Smt. Rakhee Jadhav — dedicated public service, development works and community engagement across Ghatkopar.",
+    "ogImage": "/placeholders/rakhee-og.svg",
+    "twitterTitle": "Smt. Rakhee Jadhav | Ward No. 131",
+    "twitterDescription": "Corporator of Ward No. 131 & Standing Committee Member, BMC. Serving Ghatkopar with dedication and development.",
+    "twitterImage": "/placeholders/rakhee-og.svg",
+    "canonical": "/",
+    "robots": "index, follow"
+  },
+  "about": {
+    "title": "About Smt. Rakhee Jadhav | Corporator Ward No. 131",
+    "description": "Learn about Smt. Rakhee Jadhav's journey, leadership and public service as Corporator of Ward No. 131, Ghatkopar.",
+    "ogImage": "/placeholders/rakhee-about.svg",
+    "canonical": "/about"
+  },
+  "news": {
+    "title": "News & Updates | Smt. Rakhee Jadhav",
+    "description": "Latest ward updates, development announcements and community programmes from Ward No. 131, Ghatkopar.",
+    "ogImage": "/placeholders/rakhee-news.svg",
+    "canonical": "/news"
+  },
+  "gallery": {
+    "title": "Photo Gallery | Smt. Rakhee Jadhav",
+    "description": "Photos from development works, community events and public meetings across Ward No. 131.",
+    "ogImage": "/placeholders/rakhee-gallery.svg",
+    "canonical": "/gallery"
+  },
+  "contact": {
+    "title": "Contact Office | Smt. Rakhee Jadhav",
+    "description": "Contact the corporator office for Ward No. 131, Ghatkopar. Address, phone, email and office hours.",
+    "ogImage": "/placeholders/rakhee-contact.svg",
+    "canonical": "/contact"
+  },
+  "speeches": {
+    "title": "Speeches | Smt. Rakhee Jadhav",
+    "description": "Welcome addresses, vision speeches and public messages from Smt. Rakhee Jadhav.",
+    "ogImage": "/placeholders/rakhee-og.svg",
+    "canonical": "/speeches"
+  }
+}

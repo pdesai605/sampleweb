@@ -1,0 +1,83 @@
+[
+  {
+    "id": "dw-1",
+    "title": "Road Development",
+    "description": "Resurfacing, footpath repairs and junction improvements across key lanes in Ward No. 131.",
+    "icon": "road",
+    "image": "/placeholders/rakhee-dev-road.svg",
+    "order": 0,
+    "featured": true
+  },
+  {
+    "id": "dw-2",
+    "title": "Drainage",
+    "description": "Storm water drain cleaning, desilting and new drainage connections to prevent waterlogging.",
+    "icon": "droplets",
+    "image": "/placeholders/rakhee-dev-drainage.svg",
+    "order": 1,
+    "featured": true
+  },
+  {
+    "id": "dw-3",
+    "title": "Street Lighting",
+    "description": "Installation and repair of street lights for safer neighbourhoods and improved visibility.",
+    "icon": "lightbulb",
+    "image": "/placeholders/rakhee-dev-lighting.svg",
+    "order": 2,
+    "featured": true
+  },
+  {
+    "id": "dw-4",
+    "title": "Garden Beautification",
+    "description": "Maintenance and beautification of public gardens, planting drives and green spaces.",
+    "icon": "leaf",
+    "image": "/placeholders/rakhee-dev-garden.svg",
+    "order": 3,
+    "featured": true
+  },
+  {
+    "id": "dw-5",
+    "title": "Schools",
+    "description": "Support for school infrastructure, safety improvements and educational programmes.",
+    "icon": "school",
+    "image": "/placeholders/rakhee-dev-school.svg",
+    "order": 4,
+    "featured": false
+  },
+  {
+    "id": "dw-6",
+    "title": "Public Facilities",
+    "description": "Upgradation of community halls, public toilets and civic amenity centres.",
+    "icon": "building",
+    "image": "/placeholders/rakhee-dev-public.svg",
+    "order": 5,
+    "featured": false
+  },
+  {
+    "id": "dw-7",
+    "title": "Healthcare",
+    "description": "Health camps, medical awareness drives and coordination with BMC health services.",
+    "icon": "heart",
+    "image": "/placeholders/rakhee-dev-health.svg",
+    "order": 6,
+    "featured": false
+  },
+  {
+    "id": "dw-8",
+    "title": "Sports Infrastructure",
+    "description": "Sports ground maintenance, youth tournaments and vision for Odeon Sports Complex.",
+    "icon": "trophy",
+    "image": "/placeholders/rakhee-dev-sports.svg",
+    "order": 7,
+    "featured": true
+  },
+  {
+    "id": "dw-9",
+    "title": "Future Projects",
+    "description": "Upcoming BMC projects including road widening, new gardens and digital citizen services.",
+    "icon": "sparkles",
+    "image": "/placeholders/rakhee-dev-future.svg",
+    "order": 8,
+    "featured": false
+  }
+]
